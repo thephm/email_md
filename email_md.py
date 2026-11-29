@@ -17,7 +17,7 @@ from datetime import datetime, timezone
 import tzlocal 
 
 import sys
-sys.path.insert(1, '../../github/hal/') 
+sys.path.insert(1, '../../github/hal_py/') 
 import person
 sys.path.insert(1, '../../github/message_md/') 
 import message_md
