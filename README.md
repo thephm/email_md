@@ -12,7 +12,7 @@ Install the Python dependencies first:
 pip install -r requirements.txt
 ```
 
-You also need the sibling repos referenced by the local import paths in `email_md.py`, including `message_md` and `hal`.
+You also need the sibling repos referenced by the local import paths in `email_md.py`, including `message_md` and `hal_py`.
 
 Refer to your email provider's help pages to find out how to get an application password. If they require two-factor authentication (2FA), then this tool won't work for you.
 
